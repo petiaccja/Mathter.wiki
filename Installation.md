@@ -1,4 +1,4 @@
-Mathter is a header-only library, so you don't need to compile it. Clone the repository and include files from <RepoDir>/Mathter/. The rest of the files are required for development, and are of no use to you, however, you may find some examples in there. If you want to know how fast code runs on your system, you may compile and execute the test program.
+Mathter is a header-only library, so you don't need to compile it. Clone the repository and include files from &lt;RepoDir&gt;/Mathter/. The rest of the files are required for development, and are of no use to you, however, you may find some examples in there. If you want to know how fast code runs on your system, you may compile and execute the test program.
 
 **Supported compilers:**
 * Visual Studio 2015 Update 2 or later
