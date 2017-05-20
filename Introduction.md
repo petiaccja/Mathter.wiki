@@ -1,6 +1,6 @@
 Mathter is a linear algebra and geometry library for primarily game developers. What sets it apart from the rest is the possibility to configure it to use your conventions, so it will certainly click with the rest of your code. The library puts great effort on making the API easy, intuitive, and as little user code as possible. Additionally, it is SIMD accelerated, so you can expect it to be fast.
 
-Main features of the library (To Be Added (TBA) features in parentheses):
+**Main features of the library** (To Be Added (TBA) features in parentheses):
 - Header-only: just include Mathter/*
 - Vectors, Matrices, (Quaternions TBA), Hyperplanes, Parametric lines
 - In any dimension
@@ -26,7 +26,7 @@ Main features of the library (To Be Added (TBA) features in parentheses):
   - Line-line, line segment-line segment intersection in 2D
   - Distance from plane (distance from line and line segment TBA)
 
-Shortcomings:
+**Shortcomings**:
 - No dynamically sized matrices and vectors
 - Slow compilation: explicit template specialization in your project helps with this
 - Vector and matrix FP32 arithmetic has full SIMD support, but no FP64 support yet. Others, such as swizzling, is not SIMD accelerated.
