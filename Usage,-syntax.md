@@ -1,0 +1,1 @@
+The syntax of the library is natural. It's pretty much the same as on paper, and if you used OpenGL or DirectX you will be familiar with functions like "cross" or "dot". Coding errors that make no sense are revealed at compile time, so feel free to write down anything.
