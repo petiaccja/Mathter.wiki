@@ -3,7 +3,7 @@ Mathter is a linear algebra and geometry library primarily for game developers. 
 
 **Main features of the library** (To Be Added (TBA) features in parentheses):
 - Header-only: just include Mathter/*
-- Vectors, Matrices, (Quaternions TBA), Hyperplanes, Parametric lines
+- Vectors, matrices, quaternions, hyperplanes, parametric lines
 - In any dimension
 - Configurable:
   - Base data type: float, double, integer (std::complex, custom TBA)
