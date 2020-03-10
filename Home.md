@@ -1,3 +1,5 @@
+THE WIKI IS OUT OF DATE. USE THE README AND THE DOXYGEN LINKED IN THE README.
+
 Welcome to the Mathter wiki!
 
 In here, you will find information about the usage of mathter. See table of contents:
